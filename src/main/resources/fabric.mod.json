@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "newmod",
+	"version": "${version}",
+	"name": "newmod",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"SniperJohnny"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/newmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.sniperjohnny.github.newmod.Newmod"
+		],
+		"client": [
+			"io.sniperjohnny.github.newmod.client.NewmodClient"
+		],
+		"fabric-datagen": [
+			"io.sniperjohnny.github.newmod.client.NewmodDataGenerator"
+		]
+	},
+	"mixins": [
+		"newmod.mixins.json",
+		{
+			"config": "newmod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
