@@ -13,7 +13,7 @@ import net.minecraft.world.item.ItemStack;
 
 public class ResourceCreativeModeTab {
     public static final ResourceKey<CreativeModeTab> CUSTOM_CREATIVE_TAB_KEY = ResourceKey.create(
-            BuiltInRegistries.CREATIVE_MODE_TAB.key(), Identifier.fromNamespaceAndPath(Newmod.MOD_ID, "creative_tab")
+            BuiltInRegistries.CREATIVE_MODE_TAB.key(), Identifier.fromNamespaceAndPath(Newmod.MOD_ID, "resource_creative_tab")
     );
     public static final CreativeModeTab CUSTOM_CREATIVE_TAB = FabricItemGroup.builder()
             .icon(() -> new ItemStack(ModResources.ROCK))

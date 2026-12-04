@@ -1,0 +1,15 @@
+{
+  "item.newmod.rock": "Rock",
+  "item.newmod.ragout_rabbit_stew": "Ragout Rabbit Stew",
+
+  "item.minecraft.potion.effect.fullfilled": "Potion of Fullfillment",
+  "item.minecraft.splash_potion.effect.fullfilled": "Splash Potion of Fullfillment",
+  "item.minecraft.lingering_potion.effect.fullfilled": "Liingering Potion of Fullfillment",
+
+  "effect.newmod.fullfilled": "Fullfilled",
+
+
+  "foodgroup.newmod": "Foods Creative Mode Tab",
+  "potionsgroup.newmod": "Potions Creative Mode Tab",
+  "resourcegroup.newmod": "Resources Creative Mode Tab"
+}

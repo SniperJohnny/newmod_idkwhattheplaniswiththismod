@@ -16,7 +16,7 @@ public class ModPotions {
             Registry.registerForHolder(
                     BuiltInRegistries.POTION,
                     Identifier.fromNamespaceAndPath(Newmod.MOD_ID, "tater"),
-                    new Potion("tater",
+                    new Potion("fullfilled",
                             new MobEffectInstance(
                                     FullfilledEffect.FULLFILLED,
                                     3600, 2)));

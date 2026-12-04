@@ -1,8 +1,11 @@
 package io.sniperjohnny.github.newmod;
 
 import io.sniperjohnny.github.newmod.effects.FullfilledEffect;
+import io.sniperjohnny.github.newmod.moditems.ModFoods;
 import io.sniperjohnny.github.newmod.moditems.ModPotions;
 import io.sniperjohnny.github.newmod.moditems.ModResources;
+import io.sniperjohnny.github.newmod.moditems.modcreativemodetabs.FoodCreativeModeTab;
+import io.sniperjohnny.github.newmod.moditems.modcreativemodetabs.PotionsCreativeModeTab;
 import io.sniperjohnny.github.newmod.moditems.modcreativemodetabs.ResourceCreativeModeTab;
 import net.fabricmc.api.ModInitializer;
 
@@ -36,9 +39,12 @@ public class Newmod implements ModInitializer {
 	private void registerItems() {
 		ModResources.initializeResources();
 		ModPotions.registerPotions();
+		ModFoods.initializeFoods();
 	}
 	private void registerCreativeModeTab() {
+		FoodCreativeModeTab.registerCreativemodeTab();
 		ResourceCreativeModeTab.registerCreativemodeTab();
+		PotionsCreativeModeTab.registerCreativemodeTab();
 	}
 
 	public static Identifier id(String path) {
