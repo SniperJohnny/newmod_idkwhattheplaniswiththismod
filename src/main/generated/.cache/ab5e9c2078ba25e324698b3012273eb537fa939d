@@ -1,5 +1,11 @@
 // 1.21.11	-999999999-01-01T00:00:00	newmod/Model Definitions
+a49f2a7c5eca5500fc2dbff19778db5d03722d6f assets/newmod/items/crystallite_ingot.json
+88f47863db7714e04bf82150c670cfc7eacae856 assets/newmod/items/crystallite_pickaxe.json
+95e0d3f34f2080cf0a2b715f8cd7627024e2534e assets/newmod/items/dark_repulsor.json
 b7d1e1bc7d2b43e7f31f9465a5bad4ca33c42a8c assets/newmod/items/ragout_rabbit_stew.json
 1d250e704b03c9769fbeca3eb1228ddba4dfcb21 assets/newmod/items/rock.json
+9a1576f78a7c94ef9a791e44b133048658e153ec assets/newmod/models/item/crystallite_ingot.json
+320fe6715ea5fe5a5b7aad7e094b3b70da63b23e assets/newmod/models/item/crystallite_pickaxe.json
+03edd01d1f54906e73d5bad437115b44ab79f361 assets/newmod/models/item/dark_repulsor.json
 b6b1979853da752260f27c522918a722c198d007 assets/newmod/models/item/ragout_rabbit_stew.json
 62faa3ea694f96101e413f665d5c8b46875245d4 assets/newmod/models/item/rock.json

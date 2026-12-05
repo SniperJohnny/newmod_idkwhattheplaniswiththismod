@@ -1,13 +1,26 @@
 {
   "item.newmod.rock": "Rock",
   "item.newmod.ragout_rabbit_stew": "Ragout Rabbit Stew",
+  "item.newmod.blackwyrm_coat": "Blackwyrm Coat",
+  "item.newmod.dark_repulsor": "Dark Repulsor",
+  "item.newmod.crystallite_pickaxe": "Crystallite Pickaxe",
+
+
+
 
   "item.minecraft.potion.effect.fullfilled": "Potion of Fullfillment",
   "item.minecraft.splash_potion.effect.fullfilled": "Splash Potion of Fullfillment",
   "item.minecraft.lingering_potion.effect.fullfilled": "Liingering Potion of Fullfillment",
 
+
   "effect.newmod.fullfilled": "Fullfilled",
 
+
+  "sao.toolsgroup.newmod": "Sao Tools",
+  "sao.foodgroup.newmod": "Sao Foods",
+  "sao.potionsgroup.newmod": "Sao Potions",
+  "sao.resourcegroup.newmod": "Sao Resources",
+  "sao.weaponsgroup.newmod": "Sao Weapons",
 
   "foodgroup.newmod": "Foods Creative Mode Tab",
   "potionsgroup.newmod": "Potions Creative Mode Tab",

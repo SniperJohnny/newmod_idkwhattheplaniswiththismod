@@ -18,11 +18,6 @@ import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
 import java.util.function.Function;
 
 public class ModFoods {
-    public static final Consumable RAGOUT_RABBIT_STEW_FOOD_CONSUMABLE_COMPONENT = Consumables.defaultFood()
-            // The duration is in ticks, 20 ticks = 1 second
-            .onConsume(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(FullfilledEffect.FULLFILLED, 6 * 20, 1), 1.0f))
-            .build();
-    public static final Item RAGOUT_RABBIT_STEW = register("ragout_rabbit_stew", Item::new, new Item.Properties().food(new FoodProperties.Builder().build(), RAGOUT_RABBIT_STEW_FOOD_CONSUMABLE_COMPONENT));
 
 
     public static <T extends Item> T register(String name, Function<Item.Properties, T> itemFactory, Item.Properties settings) {

@@ -7,6 +7,8 @@ import io.sniperjohnny.github.newmod.moditems.ModResources;
 import io.sniperjohnny.github.newmod.moditems.modcreativemodetabs.FoodCreativeModeTab;
 import io.sniperjohnny.github.newmod.moditems.modcreativemodetabs.PotionsCreativeModeTab;
 import io.sniperjohnny.github.newmod.moditems.modcreativemodetabs.ResourceCreativeModeTab;
+import io.sniperjohnny.github.newmod.moditems.sao.*;
+import io.sniperjohnny.github.newmod.moditems.sao.modcreativemodetabs.*;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -40,11 +42,23 @@ public class Newmod implements ModInitializer {
 		ModResources.initializeResources();
 		ModPotions.registerPotions();
 		ModFoods.initializeFoods();
+		SaoEquipmentItems.initializeEquipmentItems();
+		SaoFoods.initializeSAOFoods();
+		SaoResources.initializeSAOResources();
+		SaoTools.initializeSaoTools();
+		SaoWeapons.initializeSaoWeapons();
 	}
 	private void registerCreativeModeTab() {
 		FoodCreativeModeTab.registerCreativemodeTab();
 		ResourceCreativeModeTab.registerCreativemodeTab();
 		PotionsCreativeModeTab.registerCreativemodeTab();
+
+		//Sao Items
+		SaoFoodCreativeModeTab.registerCreativemodeTab();
+		SaoResourceCreativeModeTab.registerCreativemodeTab();
+		SaoToolsCreativeModeTabs.registerCreativemodeTab();
+		SaoPotionsCreativeModeTab.registerCreativemodeTab();
+		SaoWeaponsCreativeModeTabs.registerCreativemodeTab();
 	}
 
 	public static Identifier id(String path) {

@@ -1,0 +1,9 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "newmod:blackwyrm_coat"
+      }
+    ]
+  }
+}

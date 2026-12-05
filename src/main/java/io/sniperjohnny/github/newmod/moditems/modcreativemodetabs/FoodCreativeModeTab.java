@@ -1,8 +1,7 @@
 package io.sniperjohnny.github.newmod.moditems.modcreativemodetabs;
 
 import io.sniperjohnny.github.newmod.Newmod;
-import io.sniperjohnny.github.newmod.moditems.ModFoods;
-import io.sniperjohnny.github.newmod.moditems.ModResources;
+import io.sniperjohnny.github.newmod.moditems.sao.SaoFoods;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -17,10 +16,10 @@ public class FoodCreativeModeTab {
             BuiltInRegistries.CREATIVE_MODE_TAB.key(), Identifier.fromNamespaceAndPath(Newmod.MOD_ID, "food_creative_tab")
     );
     public static final CreativeModeTab CUSTOM_CREATIVE_TAB = FabricItemGroup.builder()
-            .icon(() -> new ItemStack(ModFoods.RAGOUT_RABBIT_STEW))
+            .icon(() -> new ItemStack(SaoFoods.RAGOUT_RABBIT_STEW))
             .title(Component.translatable("foodgroup.newmod"))
             .displayItems((params, output) -> {
-                output.accept(ModFoods.RAGOUT_RABBIT_STEW);
+                output.accept(SaoFoods.RAGOUT_RABBIT_STEW);
 
             })
             .build();
